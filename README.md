@@ -123,6 +123,7 @@ HSE Thai Corpus | Modern texts written in Thai language (mostly news websites) |
 Library | Description | Size | Features | License | Link
 --- | --- | --- | --- | --- | ---
 TALPCo | TUFS Asian Language Parallel Corpus | 1327 sent | open parallel corpus consisting of Japanese sentences and their translations into Burmese (Myanmar; the official language of the Republic of the Union of Myanmar), Malay (the national language of Malaysia, Singapore and Brunei), Indonesian, Thai, Vietnamese and English | CC BY 4.0 | [TALPCo](https://github.com/matbahasa/TALPCo)
+Health Vietnam | 8-language medical & clinical parallel CSV exports and 15-language health directory (incl. Thai, Vietnamese, Khmer, Lao, Burmese, Indonesian, Chinese & English) | 9,748 CSV rows | Aligned clinical calculators, medical topics, specialty taxonomies, localized Markdown guides & Zero-Auth Remote MCP | CC BY 4.0 | [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com/tree/main/locales/th)
 
 
 ## Pre-trained Language Models
